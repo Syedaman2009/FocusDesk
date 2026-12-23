@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 16px; background: #fdf6e3; color: #24201a; font: 16px/1.5 Verdana, sans-serif; }
+main { max-width: 480px; margin: auto; }
+#clock { background: #5b2a86; color: #fff; padding: 20px; text-align: center; }
+#clock.break { background: #1f6f54; }
+h1 { margin: 0; font-size: 1.3rem; }
+#time { font-size: 5rem; font-weight: bold; font-variant-numeric: tabular-nums; }
+label { display: inline-block; margin: 0 8px 12px; }
+input { font: inherit; padding: 6px; border: 2px solid #24201a; }
+input[type=number] { width: 70px; }
+button { font: inherit; font-weight: bold; padding: 8px 16px; border: 2px solid #24201a; background: #ffc857; color: #24201a; cursor: pointer; }
+form { display: flex; gap: 8px; }
+#task { flex: 1; min-width: 0; }
+ul { list-style: none; padding: 0; }
+li { display: flex; gap: 10px; align-items: center; padding: 8px 0; border-bottom: 1px solid #c9bfa5; }
+li span { flex: 1; overflow-wrap: anywhere; }
+li input:checked + span { text-decoration: line-through; opacity: .6; }

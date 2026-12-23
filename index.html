@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study timer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <section id="clock">
+    <h1>Study timer</h1>
+    <p id="mode">Focus</p>
+    <div id="time">25:00</div>
+    <label>Focus minutes <input id="focus" type="number" min="1" max="180" value="25"></label>
+    <label>Break minutes <input id="rest" type="number" min="1" max="60" value="5"></label>
+    <button id="start">Start</button>
+    <button id="reset">Reset</button>
+  </section>
+  <section>
+    <h2>Tasks</h2>
+    <form id="form">
+      <input id="task" placeholder="What will you study?" aria-label="New task" required>
+      <button>Add</button>
+    </form>
+    <ul id="list"></ul>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
